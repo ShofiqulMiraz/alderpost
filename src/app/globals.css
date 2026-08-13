@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* The one custom rule in the app: a caret that blinks while tokens stream in,
+   so the answer visibly arrives rather than appearing all at once. */
+@keyframes caret-blink {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  55%,
+  100% {
+    opacity: 0.15;
+  }
+}
+
+.streaming-caret {
+  animation: caret-blink 1s steps(1, end) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .streaming-caret {
+    animation: none;
+  }
+}

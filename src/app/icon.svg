@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Matches the "A" mark in the app header. The letter is drawn as strokes
+       rather than <text> so it renders identically everywhere — favicon
+       contexts do not reliably have webfonts, and system font fallbacks change
+       the glyph shape. White on dark keeps it legible against both light and
+       dark browser chrome. -->
+  <rect width="64" height="64" rx="14" fill="#0f172a" />
+  <path
+    d="M20 46 L32 18 L44 46"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M24.5 37 H39.5"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+</svg>

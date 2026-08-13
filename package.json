@@ -1,0 +1,30 @@
+{
+  "name": "alderpost-demo",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "embeddings": "tsx scripts/build-embeddings.ts",
+    "predev": "tsx scripts/build-embeddings.ts --if-missing",
+    "dev": "next dev",
+    "build": "npm run embeddings && next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@google/genai": "^2.17.0",
+    "next": "^16.3.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "tailwindcss": "^4.1.13",
+    "tsx": "^4.20.5",
+    "typescript": "^7.0.2"
+  }
+}
